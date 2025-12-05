@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Final Project Planning Sheet</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+        .sheet {
+            background: white;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            padding: 15mm;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        h1 {
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 20px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .header-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        
+        /* Grid cho khu vực vẽ */
+        .sketch-area {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            height: 350px;
+        }
+        .sketch-box {
+            border: 2px solid #333;
+            border-radius: 4px;
+            position: relative;
+            background-image: radial-gradient(#ccc 1px, transparent 1px);
+            background-size: 20px 20px; /* Lưới chấm chấm để dễ vẽ */
+        }
+        .label {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        /* Khung Mobile */
+        .mobile-wrapper {
+            width: 30%;
+        }
+        .mobile-frame {
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+            border: 3px solid #333;
+        }
+
+        /* Khung Desktop */
+        .desktop-wrapper {
+            width: 70%;
+        }
+        .desktop-frame {
+            width: 100%;
+            height: 100%;
+            border: 3px solid #333;
+        }
+        .browser-bar {
+            height: 20px;
+            border-bottom: 2px solid #333;
+            display: flex;
+            align-items: center;
+            padding-left: 5px;
+            gap: 3px;
+        }
+        .dot { width: 6px; height: 6px; border-radius: 50%; background: #333; }
+
+        /* Phần Extras & Checklist */
+        .planning-section {
+            border: 1px solid #333;
+            padding: 15px;
+            margin-top: 15px;
+        }
+        .section-title {
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #999;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .extras-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .extra-item {
+            border: 1px dashed #999;
+            padding: 10px;
+            height: 60px;
+            position: relative;
+        }
+        .extra-item span {
+            font-size: 10px;
+            color: #666;
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .extra-content {
+            font-size: 14px;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        /* Checklist */
+        .checklist {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+        }
+        .square {
+            width: 15px;
+            height: 15px;
+            border: 1px solid #333;
+            display: inline-block;
+            background: white;
+        }
+
+        /* Nút in */
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        @media print {
+            body { background: white; padding: 0; }
+            .sheet { margin: 0; width: 100%; box-shadow: none; }
+            .print-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <button class="print-btn" onclick="window.print()">🖨️ IN RA GIẤY (PRINT)</button>
+
+    <div class="sheet">
+        <h1>Capstone Project Planning Sheet</h1>
+        
+        <div class="header-info">
+            <span><strong>Project Name:</strong> _______________________</span>
+            <span><strong>Student Name:</strong> _______________________</span>
+        </div>
+
+        <!-- Khu vực vẽ phác thảo -->
+        <div class="sketch-area">
+            <div class="mobile-wrapper">
+                <div class="label">Mobile View (Responsive)</div>
+                <div class="sketch-box mobile-frame"></div>
+            </div>
+            <div class="desktop-wrapper">
+                <div class="label">Desktop / Laptop View</div>
+                <div class="sketch-box desktop-frame">
+                    <div class="browser-bar">
+                        <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Khu vực liệt kê 4 Extras (Đã điền sẵn nội dung) -->
+        <div class="planning-section">
+            <div class="section-title">My 4 "Extras" (Tính năng bổ sung)</div>
+            <div style="font-size: 12px; margin-bottom: 10px; color: #555;">
+                <i>Define clearly what extra features you implemented.</i>
+            </div>
+            <div class="extras-grid">
+                <div class="extra-item">
+                    <span>Extra #1: Typography</span>
+                    <div class="extra-content">Google Fonts (Poppins)</div>
+                </div>
+                <div class="extra-item">
+                    <span>Extra #2: Icons</span>
+                    <div class="extra-content">Font Awesome Icons</div>
+                </div>
+                <div class="extra-item">
+                    <span>Extra #3: Layout Tech</span>
+                    <div class="extra-content">CSS Flexbox (Header/About)</div>
+                </div>
+                <div class="extra-item">
+                    <span>Extra #4: Interactivity</span>
+                    <div class="extra-content">CSS Transitions (Hover)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Checklist kiểm tra trước khi nộp (Tiếng Việt) -->
+        <div class="planning-section">
+            <div class="section-title">Final Submission Checklist</div>
+            <div class="checklist">
+                <div class="check-item"><span class="square"></span> Check W3C Validator (Xanh ✅)</div>
+                <div class="check-item"><span class="square"></span> Test Responsive (Điện thoại)</div>
+                <div class="check-item"><span class="square"></span> File CSS gọn gàng</div>
+                <div class="check-item"><span class="square"></span> Đã có Video/Bài viết</div>
+            </div>
+        </div>
+
+        <!-- Ghi chú cho Video/Write-up -->
+        <div class="planning-section" style="margin-top: 15px; border: none; padding: 0;">
+            <div class="section-title" style="border-bottom: 1px dashed #999;">Notes for Video Script / Description:</div>
+            <div style="height: 100px; background-image: linear-gradient(#999 1px, transparent 1px); background-size: 100% 25px; margin-top: 5px;"></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
